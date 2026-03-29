@@ -46,6 +46,7 @@ Sebagai contoh, untuk **Rp 3.500.000**:
 3. Temukan file bernama `index.html`.
 4. Buka file `index.html` tersebut di Browser favorit Anda (Google Chrome, Firefox, Safari, Microsoft Edge, dll).
 5. Aplikasi siap digunakan!
+6. Atau Kunjungi https://kalkulator-mbg.vercel.app/
 
 ---
 *Didesain dan dikembangkan sebagai referensi simpel perbandingan anggaran biaya MBG.*

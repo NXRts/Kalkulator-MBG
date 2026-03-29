@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator MBG</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <h1 class="title">Kalkulator MBG</h1>
+            <div class="subtitle-container">
+                <p class="subtitle">1,2T Rupiah = 1 Hari MBG</p>
+            </div>
+            
+            <div class="input-group">
+                <label for="money-input">Masukkan Jumlah Uang</label>
+                <div class="input-wrapper">
+                    <span class="currency-symbol">Rp</span>
+                    <input type="text" id="money-input" placeholder="0" autocomplete="off" inputmode="numeric">
+                </div>
+            </div>
+
+            <div class="results-container">
+                <div class="result-box primary">
+                    <span class="result-label">Hari MBG</span>
+                    <span class="result-value" id="res-days">0</span>
+                </div>
+                <div class="grid-results">
+                    <div class="result-box">
+                        <span class="result-label">Jam</span>
+                        <span class="result-value" id="res-hours">0</span>
+                    </div>
+                    <div class="result-box">
+                        <span class="result-label">Menit</span>
+                        <span class="result-value" id="res-minutes">0</span>
+                    </div>
+                    <div class="result-box">
+                        <span class="result-label">Detik</span>
+                        <span class="result-value" id="res-seconds">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

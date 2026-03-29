@@ -147,11 +147,13 @@ body {
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.05);
     border-radius: 16px;
-    padding: 1.25rem;
+    padding: 1.5rem;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 0.5rem;
     transition: transform 0.2s ease, background 0.2s ease;
+    text-align: center;
 }
 
 .result-box:hover {
@@ -178,53 +180,69 @@ body {
 }
 
 .result-value {
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     word-break: break-all;
-}
-
-.result-box.primary .result-value {
-    font-size: 2rem;
     background: linear-gradient(to right, #93c5fd, #c4b5fd);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    margin: 0.25rem 0;
 }
 
-.grid-results {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
+.result-box.secondary {
+    padding: 1.5rem;
 }
 
-.grid-results .result-box {
-    padding: 1.25rem 1rem;
+.uppercase {
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.mb-2 {
+    margin-bottom: 1rem;
+}
+
+.equivalents {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.equivalents p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.equivalents span.value {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.exact-box {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    text-align: center;
+    gap: 0.25rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
 }
 
-.grid-results .result-value {
+.result-exact {
     font-size: 1.25rem;
-}
-
-/* Scrollbar for container if numbers get too long */
-::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
-}
-::-webkit-scrollbar-track {
-    background: var(--bg-color);
-}
-::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 10px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-top: 0.25rem;
 }
 
 @media (max-width: 480px) {
     .calculator-card {
         padding: 2rem 1.5rem;
-    }
-    .grid-results {
-        grid-template-columns: 1fr;
     }
 }

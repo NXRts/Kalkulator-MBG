@@ -17,7 +17,7 @@
             </div>
             
             <div class="input-group">
-                <label for="money-input">Masukkan Jumlah Uang</label>
+                <label for="money-input">Masukkan Jumlah Uang (Rp)</label>
                 <div class="input-wrapper">
                     <span class="currency-symbol">Rp</span>
                     <input type="text" id="money-input" placeholder="0" autocomplete="off" inputmode="numeric">
@@ -25,22 +25,25 @@
             </div>
 
             <div class="results-container">
+                <!-- Main Result -->
                 <div class="result-box primary">
-                    <span class="result-label">Hari MBG</span>
+                    <span class="result-label">Hasil</span>
                     <span class="result-value" id="res-days">0</span>
+                    <span class="result-label">Hari MBG</span>
                 </div>
-                <div class="grid-results">
-                    <div class="result-box">
-                        <span class="result-label">Jam</span>
-                        <span class="result-value" id="res-hours">0</span>
+
+                <!-- Equivalents and Exact Box -->
+                <div class="result-box secondary">
+                    <span class="result-label uppercase mb-2">SETARA DENGAN</span>
+                    <div class="equivalents">
+                        <p><span class="value" id="res-hours">0</span> Jam</p>
+                        <p><span class="value" id="res-minutes">0</span> Menit</p>
+                        <p><span class="value" id="res-seconds">0</span> Detik</p>
                     </div>
-                    <div class="result-box">
-                        <span class="result-label">Menit</span>
-                        <span class="result-value" id="res-minutes">0</span>
-                    </div>
-                    <div class="result-box">
-                        <span class="result-label">Detik</span>
-                        <span class="result-value" id="res-seconds">0</span>
+                    
+                    <div class="exact-box">
+                        <span class="result-label">Atau tepatnya</span>
+                        <span class="result-exact" id="res-exact">0 detik</span>
                     </div>
                 </div>
             </div>
